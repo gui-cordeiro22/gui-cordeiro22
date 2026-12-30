@@ -2,7 +2,7 @@
 🎯 Front-End Web Developer
 <br />
 
-📍 Brazilian | 24 years old
+📍 Brazilian | 25 years old
 <br />
 
 🎓 Studying: Systems Analysis & Development
